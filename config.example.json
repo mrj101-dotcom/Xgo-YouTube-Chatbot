@@ -1,0 +1,28 @@
+{
+  "banned_words": [
+    "spamword",
+    "freescam",
+    "buyfollowers"
+  ],
+  "bot_name": "GarlandYouTubeBot",
+  "command_cooldown_seconds": 5,
+  "current_song": "Golden Hour \u2014 Coolum Coast Walks",
+  "gemini": {
+    "api_key": "",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta",
+    "model": "gemini-3.8-flash",
+    "pro_model": "gemini-3-pro"
+  },
+  "max_caps_percent": 70,
+  "rules": "Be kind. No spam, no links without permission, no hate. Have fun!",
+  "socials": "YouTube: Garland Video  |  Twitch: garland_live  |  Kick: garlandlive",
+  "stream_title": "Coolum Coast \u2014 Live Demo Stream",
+  "streamer": "Joel Garland",
+  "theme": {
+    "accent_gold": "#ffcd00",
+    "accent_teal": "#0f766e",
+    "background_navy": "#0b1f3a"
+  },
+  "uptime_minutes": 42,
+  "version": "1.3.2"
+}
